@@ -4,5 +4,6 @@ enum screenNames {
     PROFILE = 'Profile',
     SettingScreen = "SettingScreen",
     NotificationsScreen = "NotificationsScreen",
+    MyProfileScreen = "MyProfileScreen",
 }
 export default screenNames;    

@@ -12,7 +12,7 @@ export default function GeneralInfo() {
     return (
         <View style={styles.container}>
             <Text style={styles.THEHeader}>
-                Welcome to Horse Booking App!
+                Welcome to your EquiBook App!
             </Text>
             <Text style={styles.Body}>
 

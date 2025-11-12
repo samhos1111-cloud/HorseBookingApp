@@ -22,4 +22,27 @@ export const styles = StyleSheet.create({
     marginTop:6,
     paddingLeft:10, 
   },
+   avatar: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: '#eee',
+  },
+    badge: {
+    position: 'absolute',
+    right: -6,
+    top: -4,
+    backgroundColor: 'red',
+    borderRadius: 8,
+    paddingHorizontal: 5,
+    paddingVertical: 1,
+    minWidth: 16,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  badgeText: {
+    color: 'white',
+    fontSize: 10,
+    fontWeight: 'bold',
+  },
 })

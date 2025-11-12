@@ -10,7 +10,7 @@ export default function NotificationsScreen() {
   
     return (
         <View style={styles.container}>
-            <Text>Notifications Screen</Text>
+            <Text>welcome in Notifications Screen</Text>
         </View>
     );
 }
